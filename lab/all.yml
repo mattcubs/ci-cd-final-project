@@ -93,7 +93,7 @@ spec:
 apiVersion: tekton.dev/v1beta1
 kind: PipelineRun
 metadata:
-  generateName: cd-pipeline-run-
+  name: cd-pipeline-run-1
 spec:
   pipelineRef:
     name: cd-pipeline
